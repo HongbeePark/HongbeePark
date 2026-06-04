@@ -1,4 +1,4 @@
-## Hongbee Park
+## Hongbee Park 🌿
 
 I build products and study how AI behaves. I ship things that reach millions, and I research how models treat people differently depending on who they are talking to.
 
